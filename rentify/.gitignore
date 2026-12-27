@@ -43,3 +43,12 @@ next-env.d.ts
 *.db
 *.sqlite
 *.sqlite3
+
+# Database dumps / backups
+*.backup
+*.dump
+*.bak
+
+# Debug files
+/login-page.html
+/login-redirects.txt
