@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   title: "Rentify - Find Your Perfect Rental Home",
   description:
     "Discover apartments, houses and rental properties with Rentify.",
+  verification: {
+    google: "l588X1TYkQQCAJm2BJxkRWY0gVKOLxkLpWduz-CyJMc",
+  },
 };
 
 export default function RootLayout({
