@@ -1,3 +1,4 @@
+
 {
   "name": "rentify",
   "version": "0.1.0",
@@ -35,5 +36,13 @@
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5"
+  },
+  "overrides": {
+  "@prisma/config": {
+    "effect": "3.22.1"
+  },
+  "prisma": {
+    "mysql2": "3.25.0"
   }
+}
 }
